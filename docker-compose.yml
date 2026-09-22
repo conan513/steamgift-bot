@@ -1,0 +1,10 @@
+services:
+  steamgift-bot:
+    build: .
+    container_name: steamgift-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    # Optional: ensure container timezone matches host
+    environment:
+      - TZ=Europe/Budapest
