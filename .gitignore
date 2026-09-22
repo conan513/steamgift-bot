@@ -1,5 +1,3 @@
-# Environment configuration (contains sensitive session cookie)
-.env
 
 # Python
 __pycache__/
